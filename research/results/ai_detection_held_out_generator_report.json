@@ -1,0 +1,44 @@
+{
+  "experiment_name": "Leave_One_Generator_Out_Generalization_Benchmark",
+  "experiments": [
+    {
+      "held_out_generator": "mistral",
+      "train_samples_count": 633,
+      "test_samples_count": 10,
+      "test_human_samples": 5,
+      "test_ai_samples": 5,
+      "accuracy": 0.4,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1_score": 0.0,
+      "roc_auc": 0.8,
+      "false_positive_rate": 0.2,
+      "confusion_matrix": {
+        "tn": 4,
+        "fp": 1,
+        "fn": 5,
+        "tp": 0
+      }
+    },
+    {
+      "held_out_generator": "gpt4",
+      "train_samples_count": 639,
+      "test_samples_count": 4,
+      "test_human_samples": 2,
+      "test_ai_samples": 2,
+      "accuracy": 0.25,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1_score": 0.0,
+      "roc_auc": 0.5,
+      "false_positive_rate": 0.5,
+      "confusion_matrix": {
+        "tn": 1,
+        "fp": 1,
+        "fn": 2,
+        "tp": 0
+      }
+    }
+  ],
+  "scientific_conclusion": "Evaluating models on generators completely absent from the training set measures the out-of-distribution generalization gap. While in-domain ChatGPT detection yields high accuracy, unseen architectures (Mistral/GPT-4) test whether stylometric features generalize beyond generator-specific idiosyncrasies."
+}

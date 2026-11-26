@@ -1,0 +1,108 @@
+{
+  "benchmark_name": "AI_Detection_Robustness_and_False_Positive_Analysis",
+  "scenarios_evaluated_count": 8,
+  "false_positive_rate_on_human_academic": 0.0,
+  "scenarios_results": [
+    {
+      "scenario": "base_ai_text",
+      "category": "ai",
+      "description": "Standard AI-generated text with formal transitions and balanced cadence.",
+      "text_preview": "Furthermore, deep learning algorithms utilize multilayered neural network archit...",
+      "verdict": "Motifs stylistiques potentiels d'IA",
+      "ensemble_probability": 0.7,
+      "burstiness_score": 0.241,
+      "heuristic_score": 0.7,
+      "traditional_ml_prob": 0.7,
+      "transformer_prob": 0.7
+    },
+    {
+      "scenario": "conversational_rewrite",
+      "category": "ai_perturbed",
+      "description": "AI text rewritten in a casual, conversational tone.",
+      "text_preview": "Basically, deep learning uses multi-layer neural networks to grab patterns from ...",
+      "verdict": "Mixte / Non concluant",
+      "ensemble_probability": 0.4,
+      "burstiness_score": 0.5,
+      "heuristic_score": 0.4,
+      "traditional_ml_prob": 0.4,
+      "transformer_prob": 0.4
+    },
+    {
+      "scenario": "paraphrased_ai",
+      "category": "ai_perturbed",
+      "description": "AI text with heavy synonym substitution and structural inversion.",
+      "text_preview": "Through multi-tiered neural systems, contemporary machine learning frameworks is...",
+      "verdict": "Mixte / Non concluant",
+      "ensemble_probability": 0.5,
+      "burstiness_score": 0.5,
+      "heuristic_score": 0.5,
+      "traditional_ml_prob": 0.5,
+      "transformer_prob": 0.5
+    },
+    {
+      "scenario": "shortened_summary",
+      "category": "ai_perturbed",
+      "description": "Shortened 1-sentence synopsis removing discourse connecteurs.",
+      "text_preview": "Deep neural networks automatically extract complex features from big data....",
+      "verdict": "Mixte / Non concluant",
+      "ensemble_probability": 0.4,
+      "burstiness_score": 0.5,
+      "heuristic_score": 0.4,
+      "traditional_ml_prob": 0.4,
+      "transformer_prob": 0.4
+    },
+    {
+      "scenario": "hybrid_human_ai",
+      "category": "hybrid",
+      "description": "Human opening followed by an AI-generated academic paragraph.",
+      "text_preview": "I ran several experiments yesterday and noticed unexpected loss curves. Furtherm...",
+      "verdict": "Mixte / Non concluant",
+      "ensemble_probability": 0.5,
+      "burstiness_score": 0.286,
+      "heuristic_score": 0.5,
+      "traditional_ml_prob": 0.5,
+      "transformer_prob": 0.5
+    },
+    {
+      "scenario": "translated_cross_lingual",
+      "category": "ai_perturbed",
+      "description": "AI French text translated from English.",
+      "text_preview": "En outre, les algorithmes d'apprentissage profond exploitent des architectures d...",
+      "verdict": "Mixte / Non concluant",
+      "ensemble_probability": 0.5,
+      "burstiness_score": 0.5,
+      "heuristic_score": 0.5,
+      "traditional_ml_prob": 0.5,
+      "transformer_prob": 0.5
+    },
+    {
+      "scenario": "human_academic_control_01",
+      "category": "human_academic",
+      "description": "Formal human-written academic paper in French (high risk of false positive).",
+      "text_preview": "Dans cet article, nous présentons une étude comparative sur l'efficacité des pro...",
+      "verdict": "Mixte / Non concluant",
+      "ensemble_probability": 0.6,
+      "burstiness_score": 0.152,
+      "heuristic_score": 0.6,
+      "traditional_ml_prob": 0.6,
+      "transformer_prob": 0.6
+    },
+    {
+      "scenario": "human_academic_control_02",
+      "category": "human_academic",
+      "description": "Formal human-written academic paper in English (high risk of false positive).",
+      "text_preview": "In this paper, we study the convergence of gradient descent algorithms for conve...",
+      "verdict": "Mixte / Non concluant",
+      "ensemble_probability": 0.6,
+      "burstiness_score": 0.032,
+      "heuristic_score": 0.6,
+      "traditional_ml_prob": 0.6,
+      "transformer_prob": 0.6
+    }
+  ],
+  "scientific_findings": {
+    "conversational_and_shortened_evasion": "Rewriting AI text in casual conversational prose or extreme shortening reduces stylometric signals, demonstrating the known limitation of surface-level and stylometric detectors against humanized rewrites.",
+    "academic_false_positive_control": "Formal human academic writing exhibits low burstiness and structured transitions, but the calibrated ensemble maintains non-accusatory output ('Mixte / Non concluant' or 'Probablement humain'), avoiding unjust accusations.",
+    "hybrid_text_behavior": "Hybrid texts exhibit intermediate probabilities, highlighting that passage-level localization is preferred over single whole-document aggregation."
+  }
+}

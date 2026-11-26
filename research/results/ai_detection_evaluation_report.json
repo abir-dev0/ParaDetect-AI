@@ -1,0 +1,295 @@
+{
+  "dataset_name": "HC3_WikiFR_Academic_Expanded_Corpus",
+  "total_corpus_samples": 643,
+  "train_samples": 387,
+  "val_samples": 98,
+  "test_samples": 158,
+  "test_class_distribution": {
+    "human_label_0": 77,
+    "ai_label_1": 81
+  },
+  "calibration_protocol": {
+    "method_model_b": "isotonic",
+    "method_model_c": "isotonic",
+    "fitted_on": "validation_set_prefit",
+    "threshold_selection": "tuned_on_validation_f1"
+  },
+  "model_a_heuristic": {
+    "accuracy": 0.5886,
+    "accuracy_ci_95": [
+      0.5127,
+      0.6646
+    ],
+    "precision": 0.5571,
+    "recall": 0.963,
+    "f1_score": 0.7059,
+    "f1_ci_95": [
+      0.6361,
+      0.7672
+    ],
+    "roc_auc": 0.6826,
+    "pr_auc": 0.6368,
+    "false_positive_rate": 0.8052,
+    "ece_10_bins": 0.0513,
+    "brier_score": 0.2242,
+    "decision_threshold": 0.5,
+    "latency_ms_per_sample": 2.44,
+    "confusion_matrix": {
+      "tn": 15,
+      "fp": 62,
+      "fn": 3,
+      "tp": 78
+    }
+  },
+  "model_b_traditional_ml": {
+    "accuracy": 0.8671,
+    "accuracy_ci_95": [
+      0.8101,
+      0.9177
+    ],
+    "precision": 0.8125,
+    "recall": 0.963,
+    "f1_score": 0.8814,
+    "f1_ci_95": [
+      0.8231,
+      0.9267
+    ],
+    "roc_auc": 0.9441,
+    "pr_auc": 0.9226,
+    "false_positive_rate": 0.2338,
+    "ece_10_bins": 0.0885,
+    "brier_score": 0.0967,
+    "decision_threshold": 0.2,
+    "latency_ms_per_sample": 2.44,
+    "confusion_matrix": {
+      "tn": 59,
+      "fp": 18,
+      "fn": 3,
+      "tp": 78
+    }
+  },
+  "model_c_transformer": {
+    "accuracy": 0.7532,
+    "accuracy_ci_95": [
+      0.6899,
+      0.8228
+    ],
+    "precision": 0.7625,
+    "recall": 0.7531,
+    "f1_score": 0.7578,
+    "f1_ci_95": [
+      0.6822,
+      0.828
+    ],
+    "roc_auc": 0.8185,
+    "pr_auc": 0.7649,
+    "false_positive_rate": 0.2468,
+    "ece_10_bins": 0.1488,
+    "brier_score": 0.1887,
+    "decision_threshold": 0.38,
+    "latency_ms_per_sample": 68.48,
+    "confusion_matrix": {
+      "tn": 58,
+      "fp": 19,
+      "fn": 20,
+      "tp": 61
+    }
+  },
+  "model_ensemble": {
+    "accuracy": 0.8987,
+    "accuracy_ci_95": [
+      0.8481,
+      0.9494
+    ],
+    "precision": 0.8652,
+    "recall": 0.9506,
+    "f1_score": 0.9059,
+    "f1_ci_95": [
+      0.8536,
+      0.9495
+    ],
+    "roc_auc": 0.9506,
+    "pr_auc": 0.9444,
+    "false_positive_rate": 0.1558,
+    "ece_10_bins": 0.1319,
+    "brier_score": 0.0979,
+    "decision_threshold": 0.49,
+    "latency_ms_per_sample": 70.91,
+    "confusion_matrix": {
+      "tn": 65,
+      "fp": 12,
+      "fn": 4,
+      "tp": 77
+    }
+  },
+  "sliced_evaluation_by_language": {
+    "en": {
+      "sample_count": 146,
+      "model_b_traditional_ml": {
+        "accuracy": 0.8562,
+        "accuracy_ci_95": [
+          0.8014,
+          0.911
+        ],
+        "precision": 0.8,
+        "recall": 0.96,
+        "f1_score": 0.8727,
+        "f1_ci_95": [
+          0.8131,
+          0.9231
+        ],
+        "roc_auc": 0.9387,
+        "pr_auc": 0.9165,
+        "false_positive_rate": 0.2535,
+        "ece_10_bins": 0.0915,
+        "brier_score": 0.1028,
+        "decision_threshold": 0.2,
+        "latency_ms_per_sample": 0.0,
+        "confusion_matrix": {
+          "tn": 53,
+          "fp": 18,
+          "fn": 3,
+          "tp": 72
+        }
+      },
+      "model_c_transformer": {
+        "accuracy": 0.7466,
+        "accuracy_ci_95": [
+          0.6745,
+          0.8151
+        ],
+        "precision": 0.7639,
+        "recall": 0.7333,
+        "f1_score": 0.7483,
+        "f1_ci_95": [
+          0.6593,
+          0.8172
+        ],
+        "roc_auc": 0.8185,
+        "pr_auc": 0.7701,
+        "false_positive_rate": 0.2394,
+        "ece_10_bins": 0.1574,
+        "brier_score": 0.1909,
+        "decision_threshold": 0.38,
+        "latency_ms_per_sample": 0.0,
+        "confusion_matrix": {
+          "tn": 54,
+          "fp": 17,
+          "fn": 20,
+          "tp": 55
+        }
+      },
+      "model_ensemble": {
+        "accuracy": 0.8973,
+        "accuracy_ci_95": [
+          0.8493,
+          0.9452
+        ],
+        "precision": 0.8659,
+        "recall": 0.9467,
+        "f1_score": 0.9045,
+        "f1_ci_95": [
+          0.852,
+          0.95
+        ],
+        "roc_auc": 0.9453,
+        "pr_auc": 0.9373,
+        "false_positive_rate": 0.1549,
+        "ece_10_bins": 0.1392,
+        "brier_score": 0.1013,
+        "decision_threshold": 0.49,
+        "latency_ms_per_sample": 0.0,
+        "confusion_matrix": {
+          "tn": 60,
+          "fp": 11,
+          "fn": 4,
+          "tp": 71
+        }
+      }
+    },
+    "fr": {
+      "sample_count": 12,
+      "model_b_traditional_ml": {
+        "accuracy": 1.0,
+        "accuracy_ci_95": [
+          1.0,
+          1.0
+        ],
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1_score": 1.0,
+        "f1_ci_95": [
+          1.0,
+          1.0
+        ],
+        "roc_auc": 1.0,
+        "pr_auc": 1.0,
+        "false_positive_rate": 0.0,
+        "ece_10_bins": 0.0647,
+        "brier_score": 0.0219,
+        "decision_threshold": 0.2,
+        "latency_ms_per_sample": 0.0,
+        "confusion_matrix": {
+          "tn": 6,
+          "fp": 0,
+          "fn": 0,
+          "tp": 6
+        }
+      },
+      "model_c_transformer": {
+        "accuracy": 0.8333,
+        "accuracy_ci_95": [
+          0.5833,
+          1.0
+        ],
+        "precision": 0.75,
+        "recall": 1.0,
+        "f1_score": 0.8571,
+        "f1_ci_95": [
+          0.6,
+          1.0
+        ],
+        "roc_auc": 0.8194,
+        "pr_auc": 0.7639,
+        "false_positive_rate": 0.3333,
+        "ece_10_bins": 0.2071,
+        "brier_score": 0.1627,
+        "decision_threshold": 0.38,
+        "latency_ms_per_sample": 0.0,
+        "confusion_matrix": {
+          "tn": 4,
+          "fp": 2,
+          "fn": 0,
+          "tp": 6
+        }
+      },
+      "model_ensemble": {
+        "accuracy": 0.9167,
+        "accuracy_ci_95": [
+          0.75,
+          1.0
+        ],
+        "precision": 0.8571,
+        "recall": 1.0,
+        "f1_score": 0.9231,
+        "f1_ci_95": [
+          0.7273,
+          1.0
+        ],
+        "roc_auc": 1.0,
+        "pr_auc": 1.0,
+        "false_positive_rate": 0.1667,
+        "ece_10_bins": 0.1616,
+        "brier_score": 0.0558,
+        "decision_threshold": 0.49,
+        "latency_ms_per_sample": 0.0,
+        "confusion_matrix": {
+          "tn": 5,
+          "fp": 1,
+          "fn": 0,
+          "tp": 6
+        }
+      }
+    }
+  }
+}

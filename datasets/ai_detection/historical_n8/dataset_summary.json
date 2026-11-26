@@ -1,0 +1,26 @@
+{
+  "total_samples": 32,
+  "train_samples": 18,
+  "val_samples": 6,
+  "test_samples": 8,
+  "languages": [
+    "fr",
+    "en"
+  ],
+  "generators": [
+    "gpt4",
+    "chatgpt",
+    "llama",
+    "human",
+    "mistral"
+  ],
+  "domains": [
+    "technical",
+    "essay",
+    "history",
+    "personal",
+    "qa",
+    "academic"
+  ],
+  "is_leakage_free": true
+}

@@ -1,0 +1,30 @@
+{
+  "total_samples": 643,
+  "train_samples": 387,
+  "val_samples": 98,
+  "test_samples": 158,
+  "train_groups_count": 194,
+  "val_groups_count": 49,
+  "test_groups_count": 81,
+  "is_leakage_free": true,
+  "languages": [
+    "fr",
+    "en"
+  ],
+  "generators": [
+    "chatgpt",
+    "gpt4",
+    "llama",
+    "human",
+    "mistral"
+  ],
+  "domains": [
+    "academic_cs",
+    "academic",
+    "academic_biology",
+    "academic_medicine",
+    "academic_physics",
+    "academic_history",
+    "academic_chemistry"
+  ]
+}

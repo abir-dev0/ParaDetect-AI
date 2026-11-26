@@ -1,0 +1,55 @@
+{
+  "model_name": "Joint Cross-Encoder (mmarco-mMiniLMv2-L12-H384-v1)",
+  "is_fine_tuned": false,
+  "optimal_threshold": 0.7714,
+  "validation_calibrated_f1": 0.9474,
+  "test_metrics": {
+    "accuracy": 0.8,
+    "precision": 0.8333,
+    "recall": 0.8333,
+    "f1_score": 0.8333,
+    "roc_auc": 0.9479,
+    "false_positive_rate": 0.25,
+    "true_negatives": 6,
+    "false_positives": 2,
+    "false_negatives": 2,
+    "true_positives": 10
+  },
+  "per_class_empirical_detection": {
+    "Independent writing": {
+      "total": 6,
+      "detected_as_reuse": 1,
+      "detection_rate": 0.167
+    },
+    "Same topic but independently written": {
+      "total": 2,
+      "detected_as_reuse": 1,
+      "detection_rate": 0.5
+    },
+    "Direct plagiarism": {
+      "total": 2,
+      "detected_as_reuse": 2,
+      "detection_rate": 1.0
+    },
+    "Human paraphrase": {
+      "total": 2,
+      "detected_as_reuse": 2,
+      "detection_rate": 1.0
+    },
+    "AI-generated paraphrase": {
+      "total": 2,
+      "detected_as_reuse": 1,
+      "detection_rate": 0.5
+    },
+    "Cross-lingual paraphrase": {
+      "total": 4,
+      "detected_as_reuse": 4,
+      "detection_rate": 1.0
+    },
+    "Summarized or structurally modified source": {
+      "total": 2,
+      "detected_as_reuse": 1,
+      "detection_rate": 0.5
+    }
+  }
+}

@@ -1,0 +1,58 @@
+{
+  "baseline_clean": {
+    "tfidf_recall": 0.167,
+    "sbert_recall": 0.917,
+    "cross_encoder_recall": 0.917,
+    "source_aware_recall": 1.0,
+    "average_similarity_drop": 0.0
+  },
+  "synonym_replacement": {
+    "tfidf_recall": 0.167,
+    "sbert_recall": 0.917,
+    "cross_encoder_recall": 0.833,
+    "source_aware_recall": 1.0,
+    "average_similarity_drop": -0.0
+  },
+  "sentence_restructuring": {
+    "tfidf_recall": 0.167,
+    "sbert_recall": 0.917,
+    "cross_encoder_recall": 0.917,
+    "source_aware_recall": 1.0,
+    "average_similarity_drop": 0.0
+  },
+  "word_reordering": {
+    "tfidf_recall": 0.167,
+    "sbert_recall": 0.917,
+    "cross_encoder_recall": 0.833,
+    "source_aware_recall": 1.0,
+    "average_similarity_drop": 0.01
+  },
+  "active_passive": {
+    "tfidf_recall": 0.167,
+    "sbert_recall": 0.917,
+    "cross_encoder_recall": 0.917,
+    "source_aware_recall": 1.0,
+    "average_similarity_drop": 0.0
+  },
+  "back_translation": {
+    "tfidf_recall": 0.167,
+    "sbert_recall": 0.917,
+    "cross_encoder_recall": 0.917,
+    "source_aware_recall": 1.0,
+    "average_similarity_drop": 0.0
+  },
+  "ai_generated_rewrite": {
+    "tfidf_recall": 0.083,
+    "sbert_recall": 0.917,
+    "cross_encoder_recall": 0.917,
+    "source_aware_recall": 1.0,
+    "average_similarity_drop": 0.001
+  },
+  "summarization": {
+    "tfidf_recall": 0.0,
+    "sbert_recall": 0.917,
+    "cross_encoder_recall": 0.833,
+    "source_aware_recall": 1.0,
+    "average_similarity_drop": 0.05
+  }
+}

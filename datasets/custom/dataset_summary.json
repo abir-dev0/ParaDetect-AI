@@ -1,0 +1,28 @@
+{
+  "total_pairs": 120,
+  "unique_source_topics": 48,
+  "splits": {
+    "train": 75,
+    "validation": 25,
+    "test": 20
+  },
+  "class_distribution": {
+    "Independent writing": 36,
+    "Cross-lingual paraphrase": 24,
+    "Direct plagiarism": 12,
+    "Human paraphrase": 12,
+    "AI-generated paraphrase": 12,
+    "Summarized or structurally modified source": 12,
+    "Same topic but independently written": 12
+  },
+  "language_distribution": {
+    "en->en": 96,
+    "en->fr": 12,
+    "fr->en": 12
+  },
+  "leakage_verification": {
+    "train_test_source_overlap": 0,
+    "train_val_source_overlap": 0,
+    "is_leakage_free": true
+  }
+}

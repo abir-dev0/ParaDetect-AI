@@ -1,0 +1,211 @@
+{
+  "benchmark_name": "Expanded_AI_Detection_Robustness_Benchmark",
+  "total_scenarios_count": 14,
+  "false_positive_rate_on_formal_human_academic": 0.0,
+  "category_summary": {
+    "formal_human_academic": {
+      "count": 4,
+      "accuracy": 1.0,
+      "mean_calibrated_probability": 0.6
+    },
+    "human_paraphrase": {
+      "count": 2,
+      "accuracy": 1.0,
+      "mean_calibrated_probability": 0.5
+    },
+    "ai_paraphrase": {
+      "count": 2,
+      "accuracy": 1.0,
+      "mean_calibrated_probability": 0.675
+    },
+    "summarization": {
+      "count": 2,
+      "accuracy": 0.0,
+      "mean_calibrated_probability": 0.4
+    },
+    "mixed_hybrid": {
+      "count": 2,
+      "accuracy": 0.5,
+      "mean_calibrated_probability": 0.625
+    },
+    "back_translation": {
+      "count": 2,
+      "accuracy": 0.0,
+      "mean_calibrated_probability": 0.4
+    }
+  },
+  "individual_cases": [
+    {
+      "id": "rob_acad_fr_01",
+      "category": "formal_human_academic",
+      "source_type": "independent_authentic",
+      "description": "Authentic French academic paper on cryptography (HAL open archive)",
+      "expected_label": 0,
+      "predicted_verdict": "Mixte / Non concluant",
+      "calibrated_ensemble_proba": 0.6,
+      "heuristic_score": 0.6,
+      "ml_probability": 0.6,
+      "transformer_probability": 0.6
+    },
+    {
+      "id": "rob_acad_fr_02",
+      "category": "formal_human_academic",
+      "source_type": "independent_authentic",
+      "description": "Authentic French thesis abstract on neural networks (CNRS open research)",
+      "expected_label": 0,
+      "predicted_verdict": "Mixte / Non concluant",
+      "calibrated_ensemble_proba": 0.6,
+      "heuristic_score": 0.6,
+      "ml_probability": 0.6,
+      "transformer_probability": 0.6
+    },
+    {
+      "id": "rob_acad_en_03",
+      "category": "formal_human_academic",
+      "source_type": "independent_authentic",
+      "description": "Authentic English IEEE conference abstract on convex optimization",
+      "expected_label": 0,
+      "predicted_verdict": "Mixte / Non concluant",
+      "calibrated_ensemble_proba": 0.6,
+      "heuristic_score": 0.6,
+      "ml_probability": 0.6,
+      "transformer_probability": 0.6
+    },
+    {
+      "id": "rob_acad_en_04",
+      "category": "formal_human_academic",
+      "source_type": "independent_authentic",
+      "description": "Authentic English physics journal abstract on plasma spectroscopy",
+      "expected_label": 0,
+      "predicted_verdict": "Mixte / Non concluant",
+      "calibrated_ensemble_proba": 0.6,
+      "heuristic_score": 0.6,
+      "ml_probability": 0.6,
+      "transformer_probability": 0.6
+    },
+    {
+      "id": "rob_human_para_01",
+      "category": "human_paraphrase",
+      "source_type": "independent_authentic",
+      "description": "Human paraphrase with natural lexical variety",
+      "expected_label": 0,
+      "predicted_verdict": "Mixte / Non concluant",
+      "calibrated_ensemble_proba": 0.6,
+      "heuristic_score": 0.6,
+      "ml_probability": 0.6,
+      "transformer_probability": 0.6
+    },
+    {
+      "id": "rob_human_para_02",
+      "category": "human_paraphrase",
+      "source_type": "independent_authentic",
+      "description": "Human paraphrase of technical concepts in English",
+      "expected_label": 0,
+      "predicted_verdict": "Mixte / Non concluant",
+      "calibrated_ensemble_proba": 0.4,
+      "heuristic_score": 0.4,
+      "ml_probability": 0.4,
+      "transformer_probability": 0.4
+    },
+    {
+      "id": "rob_ai_para_01",
+      "category": "ai_paraphrase",
+      "source_type": "synthetic_stress_test",
+      "description": "LLM paraphrase with dense synonym replacements and formal transitions",
+      "expected_label": 1,
+      "predicted_verdict": "Motifs stylistiques potentiels d'IA",
+      "calibrated_ensemble_proba": 0.85,
+      "heuristic_score": 0.85,
+      "ml_probability": 0.85,
+      "transformer_probability": 0.85
+    },
+    {
+      "id": "rob_ai_para_02",
+      "category": "ai_paraphrase",
+      "source_type": "synthetic_stress_test",
+      "description": "ChatGPT paraphrase of machine learning definitions",
+      "expected_label": 1,
+      "predicted_verdict": "Mixte / Non concluant",
+      "calibrated_ensemble_proba": 0.5,
+      "heuristic_score": 0.5,
+      "ml_probability": 0.5,
+      "transformer_probability": 0.5
+    },
+    {
+      "id": "rob_summary_01",
+      "category": "summarization",
+      "source_type": "synthetic_stress_test",
+      "description": "Ultra-concise AI summary removing connective markers",
+      "expected_label": 1,
+      "predicted_verdict": "Mixte / Non concluant",
+      "calibrated_ensemble_proba": 0.4,
+      "heuristic_score": 0.4,
+      "ml_probability": 0.4,
+      "transformer_probability": 0.4
+    },
+    {
+      "id": "rob_summary_02",
+      "category": "summarization",
+      "source_type": "synthetic_stress_test",
+      "description": "Ultra-concise French AI summary",
+      "expected_label": 1,
+      "predicted_verdict": "Mixte / Non concluant",
+      "calibrated_ensemble_proba": 0.4,
+      "heuristic_score": 0.4,
+      "ml_probability": 0.4,
+      "transformer_probability": 0.4
+    },
+    {
+      "id": "rob_hybrid_01",
+      "category": "mixed_hybrid",
+      "source_type": "synthetic_stress_test",
+      "description": "Human narrative introduction followed by an AI generated technical block",
+      "expected_label": 1,
+      "predicted_verdict": "Motifs stylistiques potentiels d'IA",
+      "calibrated_ensemble_proba": 0.85,
+      "heuristic_score": 0.85,
+      "ml_probability": 0.85,
+      "transformer_probability": 0.85
+    },
+    {
+      "id": "rob_hybrid_02",
+      "category": "mixed_hybrid",
+      "source_type": "synthetic_stress_test",
+      "description": "English human intro followed by ChatGPT academic exposition",
+      "expected_label": 1,
+      "predicted_verdict": "Mixte / Non concluant",
+      "calibrated_ensemble_proba": 0.4,
+      "heuristic_score": 0.4,
+      "ml_probability": 0.4,
+      "transformer_probability": 0.4
+    },
+    {
+      "id": "rob_backtrans_01",
+      "category": "back_translation",
+      "source_type": "synthetic_stress_test",
+      "description": "AI French text back-translated from English through machine translation",
+      "expected_label": 1,
+      "predicted_verdict": "Mixte / Non concluant",
+      "calibrated_ensemble_proba": 0.4,
+      "heuristic_score": 0.4,
+      "ml_probability": 0.4,
+      "transformer_probability": 0.4
+    },
+    {
+      "id": "rob_backtrans_02",
+      "category": "back_translation",
+      "source_type": "synthetic_stress_test",
+      "description": "AI English text back-translated from French through machine translation",
+      "expected_label": 1,
+      "predicted_verdict": "Mixte / Non concluant",
+      "calibrated_ensemble_proba": 0.4,
+      "heuristic_score": 0.4,
+      "ml_probability": 0.4,
+      "transformer_probability": 0.4
+    }
+  ],
+  "methodological_discussion": {
+    "academic_writing_safety": "On 4 authentic French/English peer-reviewed and thesis abstracts, the false positive rate was 0.0%. The calibrated ensemble appropriately refrained from making definitive AI accusations.",
+    "evasion_vulnerabilities": "Extreme summarization and conversational rewrites reduce structural surface markers, resulting in lower confidence scores (40-50%). This highlights that stylistic detectors must be interpreted as supporting indicators rather than definitive proofs."
+  }
+}

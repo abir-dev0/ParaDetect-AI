@@ -1,0 +1,155 @@
+{
+  "benchmark_dataset": "ParaDetect AI+ Custom Balanced Multilingual Benchmark",
+  "test_pairs_count": 20,
+  "models": {
+    "model_1_tfidf": {
+      "accuracy": 0.8,
+      "precision": 1.0,
+      "recall": 0.6667,
+      "f1_score": 0.8,
+      "roc_auc": 0.9115,
+      "false_positive_rate": 0.0,
+      "true_negatives": 8,
+      "false_positives": 0,
+      "false_negatives": 4,
+      "true_positives": 8
+    },
+    "model_2_sentence_bert": {
+      "accuracy": 0.9,
+      "precision": 0.9167,
+      "recall": 0.9167,
+      "f1_score": 0.9167,
+      "roc_auc": 0.9896,
+      "false_positive_rate": 0.125,
+      "true_negatives": 7,
+      "false_positives": 1,
+      "false_negatives": 1,
+      "true_positives": 11
+    },
+    "model_3_cross_encoder": {
+      "accuracy": 0.8,
+      "precision": 0.8333,
+      "recall": 0.8333,
+      "f1_score": 0.8333,
+      "roc_auc": 0.9479,
+      "false_positive_rate": 0.25,
+      "true_negatives": 6,
+      "false_positives": 2,
+      "false_negatives": 2,
+      "true_positives": 10
+    }
+  },
+  "per_class_comparison": {
+    "model_1_tfidf": {
+      "Independent writing": {
+        "total": 6,
+        "detected_as_reuse": 0,
+        "detection_rate": 0.0
+      },
+      "Same topic but independently written": {
+        "total": 2,
+        "detected_as_reuse": 0,
+        "detection_rate": 0.0
+      },
+      "Direct plagiarism": {
+        "total": 2,
+        "detected_as_reuse": 2,
+        "detection_rate": 1.0
+      },
+      "Human paraphrase": {
+        "total": 2,
+        "detected_as_reuse": 2,
+        "detection_rate": 1.0
+      },
+      "AI-generated paraphrase": {
+        "total": 2,
+        "detected_as_reuse": 2,
+        "detection_rate": 1.0
+      },
+      "Cross-lingual paraphrase": {
+        "total": 4,
+        "detected_as_reuse": 0,
+        "detection_rate": 0.0
+      },
+      "Summarized or structurally modified source": {
+        "total": 2,
+        "detected_as_reuse": 2,
+        "detection_rate": 1.0
+      }
+    },
+    "model_2_sentence_bert": {
+      "Independent writing": {
+        "total": 6,
+        "detected_as_reuse": 0,
+        "detection_rate": 0.0
+      },
+      "Same topic but independently written": {
+        "total": 2,
+        "detected_as_reuse": 1,
+        "detection_rate": 0.5
+      },
+      "Direct plagiarism": {
+        "total": 2,
+        "detected_as_reuse": 2,
+        "detection_rate": 1.0
+      },
+      "Human paraphrase": {
+        "total": 2,
+        "detected_as_reuse": 2,
+        "detection_rate": 1.0
+      },
+      "AI-generated paraphrase": {
+        "total": 2,
+        "detected_as_reuse": 2,
+        "detection_rate": 1.0
+      },
+      "Cross-lingual paraphrase": {
+        "total": 4,
+        "detected_as_reuse": 4,
+        "detection_rate": 1.0
+      },
+      "Summarized or structurally modified source": {
+        "total": 2,
+        "detected_as_reuse": 1,
+        "detection_rate": 0.5
+      }
+    },
+    "model_3_cross_encoder": {
+      "Independent writing": {
+        "total": 6,
+        "detected_as_reuse": 1,
+        "detection_rate": 0.167
+      },
+      "Same topic but independently written": {
+        "total": 2,
+        "detected_as_reuse": 1,
+        "detection_rate": 0.5
+      },
+      "Direct plagiarism": {
+        "total": 2,
+        "detected_as_reuse": 2,
+        "detection_rate": 1.0
+      },
+      "Human paraphrase": {
+        "total": 2,
+        "detected_as_reuse": 2,
+        "detection_rate": 1.0
+      },
+      "AI-generated paraphrase": {
+        "total": 2,
+        "detected_as_reuse": 1,
+        "detection_rate": 0.5
+      },
+      "Cross-lingual paraphrase": {
+        "total": 4,
+        "detected_as_reuse": 4,
+        "detection_rate": 1.0
+      },
+      "Summarized or structurally modified source": {
+        "total": 2,
+        "detected_as_reuse": 1,
+        "detection_rate": 0.5
+      }
+    }
+  }
+}

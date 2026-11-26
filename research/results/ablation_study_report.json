@@ -1,0 +1,49 @@
+{
+  "study_name": "Source-Aware Feature Ablation on Held-Out Test Split (N=20)",
+  "baseline_full_model_f1": 0.8823,
+  "sample_size": 20,
+  "ablations": [
+    {
+      "ablated_component": "- Lexical-Semantic Divergence (Delta_div)",
+      "dropped_features": [
+        "lexical_semantic_divergence"
+      ],
+      "resulting_macro_f1": 0.8823,
+      "f1_drop": 0.0
+    },
+    {
+      "ablated_component": "- Sentence Alignment Features",
+      "dropped_features": [
+        "sentence_align_mean",
+        "sentence_align_max"
+      ],
+      "resulting_macro_f1": 0.8823,
+      "f1_drop": 0.0
+    },
+    {
+      "ablated_component": "- Length & Compression Ratios",
+      "dropped_features": [
+        "length_ratio",
+        "sentence_count_ratio"
+      ],
+      "resulting_macro_f1": 0.7203,
+      "f1_drop": -0.162
+    },
+    {
+      "ablated_component": "- Cross-Encoder Joint Interaction Score",
+      "dropped_features": [
+        "cross_encoder_score"
+      ],
+      "resulting_macro_f1": 0.8823,
+      "f1_drop": 0.0
+    },
+    {
+      "ablated_component": "- Concept & Entity Preservation",
+      "dropped_features": [
+        "concept_overlap_ratio"
+      ],
+      "resulting_macro_f1": 0.8823,
+      "f1_drop": 0.0
+    }
+  ]
+}

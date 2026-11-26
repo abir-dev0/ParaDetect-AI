@@ -1,0 +1,373 @@
+{
+  "model_name": "Source-Aware Multi-Class Classification Framework",
+  "dataset_name": "Held-Out Unseen Test Split (N=20)",
+  "evaluation_split": "Held-Out Unseen Test Split (Zero Source Leakage)",
+  "sample_size": 20,
+  "class_distribution": {
+    "Independent writing": 6,
+    "Same topic but independently written": 2,
+    "Direct plagiarism": 2,
+    "Human paraphrase": 2,
+    "AI-generated paraphrase": 2,
+    "Cross-lingual paraphrase": 4,
+    "Summarized or structurally modified source": 2
+  },
+  "averaging_strategy": {
+    "multiclass": "macro and weighted across 7 taxonomic classes",
+    "binary_reuse": "Classes 2-6 (reuse) vs. Classes 0-1 (independent / same-topic)",
+    "roc_pr_score": "calibrated posterior P(reuse) = sum(P(c) for c in 2..6)"
+  },
+  "leakage_verification": {
+    "train_count": 75,
+    "val_count": 25,
+    "test_count": 20,
+    "train_test_source_overlap": 0,
+    "val_test_source_overlap": 0,
+    "is_leakage_free": true
+  },
+  "multi_class_metrics": {
+    "accuracy": 0.9,
+    "macro_precision": 0.9048,
+    "macro_recall": 0.9048,
+    "macro_f1": 0.8823,
+    "weighted_f1": 0.8994,
+    "ovr_macro_roc_auc": null
+  },
+  "binary_reuse_metrics": {
+    "accuracy": 1.0,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1_score": 1.0,
+    "roc_auc": 1.0,
+    "pr_auc": 1.0,
+    "false_positive_rate": 0.0,
+    "same_topic_false_positive_rate": 0.0
+  },
+  "calibration": {
+    "ece_10_bins": 0.2146
+  },
+  "per_class_metrics": {
+    "Independent writing": {
+      "precision": 1.0,
+      "recall": 0.8333,
+      "f1_score": 0.9091,
+      "support": 6
+    },
+    "Same topic but independently written": {
+      "precision": 0.6667,
+      "recall": 1.0,
+      "f1_score": 0.8,
+      "support": 2
+    },
+    "Direct plagiarism": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1_score": 1.0,
+      "support": 2
+    },
+    "Human paraphrase": {
+      "precision": 0.6667,
+      "recall": 1.0,
+      "f1_score": 0.8,
+      "support": 2
+    },
+    "AI-generated paraphrase": {
+      "precision": 1.0,
+      "recall": 0.5,
+      "f1_score": 0.6667,
+      "support": 2
+    },
+    "Cross-lingual paraphrase": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1_score": 1.0,
+      "support": 4
+    },
+    "Summarized or structurally modified source": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1_score": 1.0,
+      "support": 2
+    }
+  },
+  "confusion_matrix": [
+    [
+      5,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      2,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      2,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      2,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      1,
+      1,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      4,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      2
+    ]
+  ],
+  "roc_curve": [
+    {
+      "x": 0.0,
+      "y": 0.0,
+      "threshold": 1.0
+    },
+    {
+      "x": 0.0,
+      "y": 0.0833,
+      "threshold": 0.9173
+    },
+    {
+      "x": 0.0,
+      "y": 0.3333,
+      "threshold": 0.911
+    },
+    {
+      "x": 0.0,
+      "y": 0.5,
+      "threshold": 0.9069
+    },
+    {
+      "x": 0.0,
+      "y": 1.0,
+      "threshold": 0.7553
+    },
+    {
+      "x": 1.0,
+      "y": 1.0,
+      "threshold": 0.1482
+    }
+  ],
+  "pr_curve": [
+    {
+      "x": 1.0,
+      "y": 0.6,
+      "threshold": 0.1482
+    },
+    {
+      "x": 1.0,
+      "y": 0.6316,
+      "threshold": 0.1492
+    },
+    {
+      "x": 1.0,
+      "y": 0.6667,
+      "threshold": 0.1494
+    },
+    {
+      "x": 1.0,
+      "y": 0.7059,
+      "threshold": 0.1495
+    },
+    {
+      "x": 1.0,
+      "y": 0.75,
+      "threshold": 0.1511
+    },
+    {
+      "x": 1.0,
+      "y": 0.8,
+      "threshold": 0.1541
+    },
+    {
+      "x": 1.0,
+      "y": 0.8571,
+      "threshold": 0.2018
+    },
+    {
+      "x": 1.0,
+      "y": 0.9231,
+      "threshold": 0.2524
+    },
+    {
+      "x": 1.0,
+      "y": 1.0,
+      "threshold": 0.7553
+    },
+    {
+      "x": 0.9167,
+      "y": 1.0,
+      "threshold": 0.8717
+    },
+    {
+      "x": 0.8333,
+      "y": 1.0,
+      "threshold": 0.8838
+    },
+    {
+      "x": 0.75,
+      "y": 1.0,
+      "threshold": 0.8854
+    },
+    {
+      "x": 0.6667,
+      "y": 1.0,
+      "threshold": 0.8893
+    },
+    {
+      "x": 0.5833,
+      "y": 1.0,
+      "threshold": 0.8992
+    },
+    {
+      "x": 0.5,
+      "y": 1.0,
+      "threshold": 0.9069
+    },
+    {
+      "x": 0.3333,
+      "y": 1.0,
+      "threshold": 0.911
+    },
+    {
+      "x": 0.25,
+      "y": 1.0,
+      "threshold": 0.9136
+    },
+    {
+      "x": 0.1667,
+      "y": 1.0,
+      "threshold": 0.9143
+    },
+    {
+      "x": 0.0833,
+      "y": 1.0,
+      "threshold": 0.9173
+    },
+    {
+      "x": 0.0,
+      "y": 1.0,
+      "threshold": 1.0
+    }
+  ],
+  "per_language_metrics": {
+    "en->en": {
+      "count": 16.0,
+      "accuracy": 0.875,
+      "macro_f1": 0.8626,
+      "binary_f1": 1.0
+    },
+    "en->fr": {
+      "count": 2.0,
+      "accuracy": 1.0,
+      "macro_f1": 1.0,
+      "binary_f1": 1.0
+    },
+    "fr->en": {
+      "count": 2.0,
+      "accuracy": 1.0,
+      "macro_f1": 1.0,
+      "binary_f1": 1.0
+    }
+  },
+  "per_transformation_metrics": {
+    "abstractive_summarization": {
+      "count": 2.0,
+      "accuracy": 1.0,
+      "macro_f1": 1.0
+    },
+    "ai_paraphrase": {
+      "count": 2.0,
+      "accuracy": 0.5,
+      "macro_f1": 0.3333
+    },
+    "cross_lingual_translation": {
+      "count": 4.0,
+      "accuracy": 1.0,
+      "macro_f1": 1.0
+    },
+    "human_paraphrase": {
+      "count": 2.0,
+      "accuracy": 1.0,
+      "macro_f1": 1.0
+    },
+    "independent_different_topics": {
+      "count": 6.0,
+      "accuracy": 0.8333,
+      "macro_f1": 0.4545
+    },
+    "same_topic_independent": {
+      "count": 2.0,
+      "accuracy": 1.0,
+      "macro_f1": 1.0
+    },
+    "verbatim_copy": {
+      "count": 2.0,
+      "accuracy": 1.0,
+      "macro_f1": 1.0
+    }
+  },
+  "limitations": [
+    "Small held-out test sample size (N=20): per-class support ranges from 2 to 6, limiting statistical power.",
+    "ROC-AUC and PR-AUC in the primary summary are computed on the binary reuse task (Classes 2-6 vs. Classes 0-1) using P(reuse) = sum_{c=2..6} P(c); multiclass OvR macro ROC-AUC is reported separately."
+  ],
+  "feature_importances": {
+    "sbert_similarity": 0.1251,
+    "cross_encoder_score": 0.0301,
+    "lexical_jaccard": 0.0798,
+    "ngram_overlap_3": 0.045,
+    "lcs_ratio": 0.109,
+    "lexical_semantic_divergence": 0.1016,
+    "length_ratio": 0.1171,
+    "sentence_count_ratio": 0.0308,
+    "is_cross_lingual": 0.0527,
+    "concept_overlap_ratio": 0.078,
+    "sentence_align_mean": 0.0999,
+    "sentence_align_max": 0.1307
+  },
+  "evaluation_config": {
+    "train_samples": 75,
+    "val_samples": 25,
+    "test_samples": 20,
+    "classifier": "RandomForestClassifier(n_estimators=120, max_depth=6, balanced) + CalibratedClassifierCV(sigmoid, cv=3)"
+  }
+}

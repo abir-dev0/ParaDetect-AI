@@ -1,0 +1,78 @@
+{
+  "dataset_metadata": {
+    "total_pairs": 120,
+    "unique_source_topics": 48,
+    "splits": {
+      "train": 75,
+      "validation": 25,
+      "test": 20
+    },
+    "languages": {
+      "en->en": 96,
+      "en->fr": 12,
+      "fr->en": 12
+    }
+  },
+  "class_level_empirical_statistics": {
+    "Independent writing": {
+      "count": 36,
+      "mean_jaccard": 0.0407,
+      "std_jaccard": 0.0185,
+      "mean_length_ratio": 0.8858,
+      "mean_words_text_1": 42.2,
+      "mean_words_text_2": 37.1
+    },
+    "Same topic but independently written": {
+      "count": 12,
+      "mean_jaccard": 0.0766,
+      "std_jaccard": 0.0431,
+      "mean_length_ratio": 0.8879,
+      "mean_words_text_1": 42.2,
+      "mean_words_text_2": 37.1
+    },
+    "Direct plagiarism": {
+      "count": 12,
+      "mean_jaccard": 0.736,
+      "std_jaccard": 0.0855,
+      "mean_length_ratio": 0.9096,
+      "mean_words_text_1": 42.2,
+      "mean_words_text_2": 38.4
+    },
+    "Human paraphrase": {
+      "count": 12,
+      "mean_jaccard": 0.1822,
+      "std_jaccard": 0.0643,
+      "mean_length_ratio": 0.8277,
+      "mean_words_text_1": 42.2,
+      "mean_words_text_2": 34.7
+    },
+    "AI-generated paraphrase": {
+      "count": 12,
+      "mean_jaccard": 0.1767,
+      "std_jaccard": 0.0556,
+      "mean_length_ratio": 0.7952,
+      "mean_words_text_1": 42.2,
+      "mean_words_text_2": 33.3
+    },
+    "Cross-lingual paraphrase": {
+      "count": 24,
+      "mean_jaccard": 0.0177,
+      "std_jaccard": 0.015,
+      "mean_length_ratio": 0.9118,
+      "mean_words_text_1": 40.8,
+      "mean_words_text_2": 37.0
+    },
+    "Summarized or structurally modified source": {
+      "count": 12,
+      "mean_jaccard": 0.2081,
+      "std_jaccard": 0.0752,
+      "mean_length_ratio": 0.4323,
+      "mean_words_text_1": 42.2,
+      "mean_words_text_2": 18.1
+    }
+  },
+  "leakage_audit": {
+    "train_test_source_id_intersection": 0,
+    "train_val_source_id_intersection": 0
+  }
+}
